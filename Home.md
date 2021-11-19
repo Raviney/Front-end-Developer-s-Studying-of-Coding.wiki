@@ -3,17 +3,17 @@ Welcome to the Front-end-Developer-s-Studying-of-Coding wiki!
 
 ## study list1
 
-use the grasshopper to draw some colorful boxes by the function of the drawbox() defaulted by the app
-random()
+use the grasshopper to draw some colorful boxes by the function of the `drawbox()` defaulted by the app
+`random()`
 `var` define a variable
 loop
 loop though
 for...of
-eg. `for var element of Backpack.equipment{}`
-string var Backpack={
-food=[‘xx’，‘yy’],
-equipment='map'
-}
+eg. ``for var element of Backpack.equipment{}``
+`string var Backpack={`
+`food=[‘xx’，‘yy’],`
+`equipment='map'`
+`}`
 判断符和逻辑运算符 assign
 Java的逻辑判断需要三个等号，而C和Py都是两个。Java句尾要用;隔开
 从一个爬山打包找绳的事例把编程具象化了，非常好的教学！
